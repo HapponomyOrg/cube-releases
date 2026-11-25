@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "serial": 1,
-  "issued": "2026-11-21T07:09:23Z",
-  "expires": "2027-02-19T07:09:23Z",
+  "serial": 2,
+  "issued": "2026-11-25T13:32:37Z",
+  "expires": "2027-02-23T13:32:37Z",
   "entries": [
     {
       "kind": "kit",
@@ -13,6 +13,17 @@
       "sha256": "03485222ddedcd2238e3b50647afa2b5213b9a834cbc32d66027f8940472b86f",
       "size": 1650324,
       "engine": ">=0.5, <0.6",
+      "signer": "9D05B85030E81677",
+      "yanked": false
+    },
+    {
+      "kind": "kit",
+      "name": "starter",
+      "version": "0.6.0",
+      "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.6.0/kit-starter-0.6.0.tar.gz",
+      "sha256": "33c29891ef0275401718e52e0299c19124f83d7634e8cf24592b269c0a74d74e",
+      "size": 1693332,
+      "engine": ">=0.6, <0.7",
       "signer": "9D05B85030E81677",
       "yanked": false
     },

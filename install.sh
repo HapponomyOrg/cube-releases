@@ -30,7 +30,8 @@
 # ${XDG_DATA_HOME:-$HOME/.local/share}/cube/versions/<version>/, with its
 # programs, LICENSE and THIRD-PARTY-NOTICES.md. The commands in the install
 # folder, cube and each cube-* tool (cube-index, cube-graph, cube-audit,
-# cube-archive, cube-ghost and cube-ledger), are links into the current
+# cube-archive, cube-ghost, cube-ledger, cube-reconcile and cube-arch-check),
+# are links into the current
 # version's folder; one switch of those links makes a version current. No file is
 # written in place: each is written under a new name and renamed. The
 # version that was current before is kept, older ones are removed, and the
