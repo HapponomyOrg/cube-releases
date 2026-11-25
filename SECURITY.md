@@ -8,7 +8,8 @@ only in cube-releases is lost at the next release.
 # Security policy
 
 This policy covers The Cube: the programs `cube`, `cube-index`,
-`cube-graph`, `cube-audit`, `cube-archive`, `cube-ghost` and `cube-ledger`,
+`cube-graph`, `cube-audit`, `cube-archive`, `cube-ghost`, `cube-ledger`,
+`cube-reconcile` and `cube-arch-check`,
 the installers and the uninstallers, the signed channel
 manifests, the starter kit, the architecture pack and the site at
 https://happonomyorg.github.io/cube-releases.
