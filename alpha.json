@@ -3,9 +3,9 @@
   "channel": "alpha",
   "version": "0.6.0",
   "tag": "cube-v0.6.0",
-  "serial": 4,
-  "issued": "2026-11-25T13:32:25Z",
-  "expires": "2027-02-23T13:32:25Z",
+  "serial": 5,
+  "issued": "2026-12-02T01:20:38Z",
+  "expires": "2027-03-02T01:20:38Z",
   "targets": {
     "x86_64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.6.0/cube-x86_64-unknown-linux-musl.tar.gz", "sha256": "3ef517e5321f6e0d1919d65588df8c89969d022822d3d092aa6a6a7c404b1688", "size": 20753000},
     "aarch64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.6.0/cube-aarch64-unknown-linux-musl.tar.gz", "sha256": "c57daa83d0e858226de3c318027d5465c6b7195f42b2a571a8c7d7598ee7660c", "size": 18854415}
