@@ -9,9 +9,10 @@ only in cube-releases is lost at the next release.
 
 This policy covers The Cube: the programs `cube`, `cube-index`,
 `cube-graph`, `cube-audit`, `cube-archive`, `cube-ghost`, `cube-ledger`,
-`cube-reconcile` and `cube-arch-check`,
+`cube-reconcile`, `cube-arch-check` and `cube-validate`,
 the installers and the uninstallers, the signed channel
-manifests, the starter kit, the architecture pack and the site at
+manifests, the core kit, the three layer packs (architecture, business and
+engineering) and the site at
 https://happonomyorg.github.io/cube-releases.
 
 ## Report a vulnerability
