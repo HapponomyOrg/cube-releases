@@ -23,7 +23,8 @@
 #      install folder itself (a 0.1.0 install: cube.exe, cube-index.exe and
 #      cube-graph.exe; each of The Cube's programs, cube and its tools
 #      cube-index, cube-graph, cube-audit, cube-archive, cube-ghost,
-#      cube-ledger, cube-reconcile and cube-arch-check, only when it reports its own name and a version; another
+#      cube-ledger, cube-reconcile, cube-arch-check and cube-validate, only when it reports its own name and a
+#      version; another
 #      program of the same name stays) and the .old.exe copies its updates
 #      left, what an interrupted install left (.cube-new.* and .cube-old.* in
 #      the folder and in versions\, .cube-install.* beside it), and the
@@ -257,7 +258,7 @@
         # A 0.1.0 install: the binaries in the install folder itself, looked
         # for under the name of each of The Cube's programs (sub-spec c01/018
         # phase 6).
-        foreach ($name in 'cube', 'cube-index', 'cube-graph', 'cube-audit', 'cube-archive', 'cube-ghost', 'cube-ledger', 'cube-reconcile', 'cube-arch-check') {
+        foreach ($name in 'cube', 'cube-index', 'cube-graph', 'cube-audit', 'cube-archive', 'cube-ghost', 'cube-ledger', 'cube-reconcile', 'cube-arch-check', 'cube-validate') {
             $exe = Join-Path $dir "$name.exe"
             if (Test-Path -LiteralPath $exe -PathType Leaf) {
                 $reported = ''

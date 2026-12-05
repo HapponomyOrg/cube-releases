@@ -30,7 +30,8 @@
 # ${XDG_DATA_HOME:-$HOME/.local/share}/cube/versions/<version>/, with its
 # programs, LICENSE and THIRD-PARTY-NOTICES.md. The commands in the install
 # folder, cube and each cube-* tool (cube-index, cube-graph, cube-audit,
-# cube-archive, cube-ghost, cube-ledger, cube-reconcile and cube-arch-check),
+# cube-archive, cube-ghost, cube-ledger, cube-reconcile, cube-arch-check and
+# cube-validate),
 # are links into the current
 # version's folder; one switch of those links makes a version current. No file is
 # written in place: each is written under a new name and renamed. The
@@ -191,7 +192,7 @@ human_size() {
 }
 
 check_tools() {
-    for tool in uname id dirname tar mkdir rmdir mv cp ln readlink rm chmod sed grep awk tail date; do
+    for tool in uname id dirname tar mkdir rmdir mv cp ln readlink rm chmod find sed grep awk tail date; do
         has "$tool" || die "this installer needs '$tool', which is not on PATH"
     done
     if has curl; then
@@ -555,7 +556,49 @@ versions_dir() {
         [ -n "${HOME:-}" ] || die "HOME is not set; set XDG_DATA_HOME to the folder that holds cube/versions"
         data="$HOME/.local/share"
     fi
-    VERSIONS="${data%/}/cube/versions"
+    DATA_DIR="${data%/}/cube"
+    VERSIONS="$DATA_DIR/versions"
+}
+
+# The account's data folder, the cube folder above versions/, is private
+# (c01/035 phase 5): on Linux cube keeps the acknowledgements of `cube ack`
+# there, and it uses the folder only when it is this account's, not a link
+# and of mode 0700 (the private-folder rule), never changing the mode
+# itself. A missing folder is made 0700 (its parents with the defaults);
+# an existing one this account owns gets mode 0700; one another account
+# owns, or a link, is left as it is, with a warning.
+private_data_dir() {
+    if [ -L "$DATA_DIR" ]; then
+        warn "$DATA_DIR is a link, so its mode is left as it is; cube does not keep its acknowledgements in a linked folder"
+        return 0
+    fi
+    made=
+    if [ ! -e "$DATA_DIR" ]; then
+        mkdir -p "$(dirname "$DATA_DIR")" || die "could not create $(dirname "$DATA_DIR"); nothing was installed"
+        (umask 077 && mkdir "$DATA_DIR") || die "could not create $DATA_DIR; nothing was installed"
+        made=1
+    fi
+    [ -d "$DATA_DIR" ] || die "$DATA_DIR is not a folder; nothing was installed"
+    if [ -z "$(find "$DATA_DIR" -prune -user "$(id -u)" 2>/dev/null)" ]; then
+        warn "$DATA_DIR belongs to another account, so its mode is left as it is"
+        return 0
+    fi
+    data_dir_private && return 0
+    # A numeric chmod keeps a folder's setgid bit on some systems (GNU), and
+    # a new folder takes it from a setgid parent (Linux): the second chmod
+    # takes the special bits off.
+    chmod 700 "$DATA_DIR" || die "could not set the mode of $DATA_DIR to 0700; nothing was installed"
+    chmod ug-s,a-t "$DATA_DIR" 2>/dev/null || :
+    if ! data_dir_private; then
+        warn "$DATA_DIR still does not have mode 0700, so cube does not keep its acknowledgements there"
+    elif [ -z "$made" ]; then
+        say "set the mode of $DATA_DIR to 0700: cube keeps its acknowledgements only in a private folder"
+    fi
+}
+
+# Whether $DATA_DIR has mode 0700 and no special bit.
+data_dir_private() {
+    [ -n "$(find "$DATA_DIR" -prune -perm 0700 2>/dev/null)" ]
 }
 
 # The programs in the archive: cube and every cube-* file.
@@ -819,6 +862,7 @@ main() {
     step 6 "installing cube $VERSION into $VERSIONS/$VERSION"
     payload_programs
     current_state
+    private_data_dir
     mkdir -p "$VERSIONS" || die "could not create $VERSIONS; nothing was installed"
     keep_flat_install
     place_version

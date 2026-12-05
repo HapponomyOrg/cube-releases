@@ -20,7 +20,8 @@
 #      opt-in);
 #   3. the commands and the programs (sub-spec c01/032): each command in the
 #      install folder (cube, its tools cube-index, cube-graph, cube-audit,
-#      cube-archive, cube-ghost, cube-ledger, cube-reconcile and cube-arch-check, and any
+#      cube-archive, cube-ghost, cube-ledger, cube-reconcile, cube-arch-check and
+#      cube-validate, and any
 #      other cube-*) that
 #      is a link into The Cube's versions folder, the switch install.sh
 #      makes; a link to anywhere else stays (another program's); every
@@ -52,7 +53,7 @@ CUBE_PATH_SET=0
 NL='
 '
 # The programs The Cube installs: cube and its tools (sub-spec c01/018 phase 6).
-PROGRAMS='cube cube-index cube-graph cube-audit cube-archive cube-ghost cube-ledger cube-reconcile cube-arch-check'
+PROGRAMS='cube cube-index cube-graph cube-audit cube-archive cube-ghost cube-ledger cube-reconcile cube-arch-check cube-validate'
 
 say() {
     printf 'uninstall.sh: %s\n' "$*"
@@ -79,7 +80,8 @@ Removes The Cube from this account: the hooks `cube setup` turned on in the
 knowledge bases it is pointed at (the git repository it runs in, each <kb>,
 each repository under a --find folder), the global git settings cube setup
 wrote, the commands cube and its tools (cube-index, cube-graph, cube-audit,
-cube-archive, cube-ghost, cube-ledger, cube-reconcile, cube-arch-check), every installed version and the hook
+cube-archive, cube-ghost, cube-ledger, cube-reconcile, cube-arch-check, cube-validate), every installed version
+and the hook
 cache. The files of a knowledge base stay. --dry-run changes
 nothing.
 EOF
