@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "serial": 4,
-  "issued": "2026-12-05T03:23:42Z",
-  "expires": "2027-03-05T03:23:42Z",
+  "serial": 5,
+  "issued": "2026-12-07T17:14:14Z",
+  "expires": "2027-03-07T17:14:14Z",
   "entries": [
     {
       "kind": "kit",
@@ -12,6 +12,17 @@
       "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.0/kit-core-0.7.0.tar.gz",
       "sha256": "0dc224089d24918e1013866ebda706ae9b46a84c79f172006ed52dbcdef73234",
       "size": 1350267,
+      "engine": ">=0.7, <0.8",
+      "signer": "9D05B85030E81677",
+      "yanked": false
+    },
+    {
+      "kind": "kit",
+      "name": "core",
+      "version": "0.7.1",
+      "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.1/kit-core-0.7.1.tar.gz",
+      "sha256": "34156772e703e2a7ac656be5820583ab03c5cc35e76e3126a38991dd582ce186",
+      "size": 1358459,
       "engine": ">=0.7, <0.8",
       "signer": "9D05B85030E81677",
       "yanked": false
@@ -63,6 +74,19 @@
     },
     {
       "kind": "pack",
+      "name": "architecture",
+      "version": "0.2.1",
+      "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.1/pack-architecture-0.2.1.tar.gz",
+      "sha256": "cdbeca0a42cf9d9eccf3ece5f5effefd3759406560c0b9d91d85ffe74fa4e987",
+      "size": 314411,
+      "engine": ">=0.7, <0.8",
+      "core": ">=0.7, <0.8",
+      "content": "b61a6d8e658212bad3fd5ef849639e9db4fcfe4850e5e89d057afe165efe53a4",
+      "signer": "9D05B85030E81677",
+      "yanked": false
+    },
+    {
+      "kind": "pack",
       "name": "business",
       "version": "0.1.0",
       "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.0/pack-business-0.1.0.tar.gz",
@@ -71,6 +95,19 @@
       "engine": ">=0.7, <0.8",
       "core": ">=0.7, <0.8",
       "content": "c4901f3e8d0d9858b010c805f80e6e52af121c05367c413c16423b92ab26f906",
+      "signer": "9D05B85030E81677",
+      "yanked": false
+    },
+    {
+      "kind": "pack",
+      "name": "business",
+      "version": "0.1.1",
+      "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.1/pack-business-0.1.1.tar.gz",
+      "sha256": "434a95da5d3ff1d6e22022df04d65484b9c88ac84725bf41f1fdeabd219bc7d0",
+      "size": 64023,
+      "engine": ">=0.7, <0.8",
+      "core": ">=0.7, <0.8",
+      "content": "39152f48ddb68f1bddf239e5f2053c07340646bdf90401f3bb9678cd1d618fa9",
       "signer": "9D05B85030E81677",
       "yanked": false
     },
@@ -97,6 +134,19 @@
       "engine": ">=0.7, <0.8",
       "core": ">=0.7, <0.8",
       "content": "82f751926ba515d5bafc5c06a12d1730666a05967eabfb2dbc4aa6ded57a46e9",
+      "signer": "9D05B85030E81677",
+      "yanked": false
+    },
+    {
+      "kind": "pack",
+      "name": "engineering",
+      "version": "0.1.1",
+      "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.1/pack-engineering-0.1.1.tar.gz",
+      "sha256": "1c575fb73dba4e091df47b6679cfbd92d00e855cd82d2619c33bde71c332bd1f",
+      "size": 304683,
+      "engine": ">=0.7, <0.8",
+      "core": ">=0.7, <0.8",
+      "content": "4738bfe277f71b1b49eca52ec31bab0f8f53b8c78b764d71f67156beb208bebf",
       "signer": "9D05B85030E81677",
       "yanked": false
     },
