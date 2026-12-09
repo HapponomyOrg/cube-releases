@@ -1,19 +1,17 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "version": "0.7.2",
-  "tag": "cube-v0.7.2",
-  "serial": 8,
-  "issued": "2026-12-08T11:37:29Z",
-  "expires": "2027-03-08T11:37:29Z",
+  "version": "0.7.3",
+  "tag": "cube-v0.7.3",
+  "serial": 9,
+  "issued": "2026-12-09T23:00:43Z",
+  "expires": "2027-03-09T23:00:43Z",
   "targets": {
-    "x86_64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/cube-x86_64-unknown-linux-musl.tar.gz", "sha256": "d6d8819bc3932a4df8d164d4453a2c654cafded83a9402ed4f5caef0dc35630d", "size": 27424346},
-    "aarch64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/cube-aarch64-unknown-linux-musl.tar.gz", "sha256": "8b9b14b9742629dcf08044b08a803332c4864dfd3429e2f1c64c0292608f65e7", "size": 25868853},
-    "x86_64-apple-darwin": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/cube-x86_64-apple-darwin.tar.gz", "sha256": "ce5f6fae5cbe094dafd3f8cc5e6a117c8807e7acee78616604c4881cc274e66f", "size": 25615824},
-    "aarch64-apple-darwin": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/cube-aarch64-apple-darwin.tar.gz", "sha256": "2ed17aabcbcbd009f451e5ab13729ba36a18d55d4e31448d4ffbba36f3e853f1", "size": 24558693}
+    "x86_64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.3/cube-x86_64-unknown-linux-musl.tar.gz", "sha256": "a61e7f96f32c06a21b86179488289f31de6facfb59a3598eb9dc2eba084723f2", "size": 28208639},
+    "aarch64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.3/cube-aarch64-unknown-linux-musl.tar.gz", "sha256": "3f43d9c6ced0e4e441cc1f22850758d245c1cbe4070741785ee873c0dfd7d9de", "size": 25946891}
   },
   "kits": {
-    "core": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/kit-core-0.7.2.tar.gz", "sha256": "0edbe17b19b9f5884eb11939d9dbf36eb33d7a9099f318542239c82093a391f1", "size": 1359995, "version": "0.7.2"},
+    "core": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.3/kit-core-0.7.3.tar.gz", "sha256": "b5299b060309f831a35679d8307d65d23daad02ff402316d0ad9392f665cd424", "size": 1367675, "version": "0.7.3"},
     "architecture": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.1/pack-architecture-0.2.1.tar.gz", "sha256": "cdbeca0a42cf9d9eccf3ece5f5effefd3759406560c0b9d91d85ffe74fa4e987", "size": 314411, "version": "0.2.1"},
     "business": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.1/pack-business-0.1.1.tar.gz", "sha256": "434a95da5d3ff1d6e22022df04d65484b9c88ac84725bf41f1fdeabd219bc7d0", "size": 64023, "version": "0.1.1"},
     "design": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.0/pack-design-0.1.0.tar.gz", "sha256": "d4623aaa2dafa5ab5d32538c227809a4a76854c9b6eb77d3578129046bf365ef", "size": 246822, "version": "0.1.0"},
@@ -21,6 +19,8 @@
     "saas": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.0/pack-saas-0.1.0.tar.gz", "sha256": "6d89fec619cf52d9b08523a6861f6f047b41de16fa75e5e40e79c37a382fa2ee", "size": 107036, "version": "0.1.0"}
   },
   "last_builds": [
+    {"target": "x86_64-apple-darwin", "version": "0.7.2", "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/cube-x86_64-apple-darwin.tar.gz", "sha256": "ce5f6fae5cbe094dafd3f8cc5e6a117c8807e7acee78616604c4881cc274e66f", "size": 25615824},
+    {"target": "aarch64-apple-darwin", "version": "0.7.2", "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/cube-aarch64-apple-darwin.tar.gz", "sha256": "2ed17aabcbcbd009f451e5ab13729ba36a18d55d4e31448d4ffbba36f3e853f1", "size": 24558693},
     {"target": "x86_64-pc-windows-msvc", "version": "0.2.0", "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.2.0/cube-x86_64-pc-windows-msvc.zip", "sha256": "8f76142088c5622fc1b3b6fe7a5a7870e51748ed6085348809af36471b32f2d2", "size": 8433891}
   ]
 }

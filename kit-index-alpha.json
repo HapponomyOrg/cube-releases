@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "serial": 6,
-  "issued": "2026-12-08T11:37:39Z",
-  "expires": "2027-03-08T11:37:39Z",
+  "serial": 7,
+  "issued": "2026-12-09T23:00:51Z",
+  "expires": "2027-03-09T23:00:51Z",
   "entries": [
     {
       "kind": "kit",
@@ -34,6 +34,17 @@
       "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.2/kit-core-0.7.2.tar.gz",
       "sha256": "0edbe17b19b9f5884eb11939d9dbf36eb33d7a9099f318542239c82093a391f1",
       "size": 1359995,
+      "engine": ">=0.7, <0.8",
+      "signer": "9D05B85030E81677",
+      "yanked": false
+    },
+    {
+      "kind": "kit",
+      "name": "core",
+      "version": "0.7.3",
+      "url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.3/kit-core-0.7.3.tar.gz",
+      "sha256": "b5299b060309f831a35679d8307d65d23daad02ff402316d0ad9392f665cd424",
+      "size": 1367675,
       "engine": ">=0.7, <0.8",
       "signer": "9D05B85030E81677",
       "yanked": false
