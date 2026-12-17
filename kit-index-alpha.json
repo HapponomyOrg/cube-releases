@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "serial": 9,
-  "issued": "2026-12-17T14:21:27Z",
-  "expires": "2027-03-17T14:21:27Z",
+  "serial": 10,
+  "issued": "2026-12-17T21:19:50Z",
+  "expires": "2027-03-17T21:19:50Z",
   "entries": [
     {
       "kind": "kit",
