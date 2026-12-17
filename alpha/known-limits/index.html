@@ -72,17 +72,18 @@
 	StarlightThemeProvider.updatePickers();
 </script></div></div></div></sl-sidebar-pane></nav><div class="main-frame astro-yntsjkba"><script type="module">var e=document.getElementById(`starlight__sidebar`),t=e?.querySelector(`sl-sidebar-state-persist`),n=`sl-sidebar-state`,r=()=>{let r=[],i=t?.dataset.hash||``;try{let e=sessionStorage.getItem(n),t=JSON.parse(e||`{}`);Array.isArray(t.open)&&t.hash===i&&(r=t.open)}catch{}return{hash:i,open:r,scroll:e?.scrollTop||0}},i=e=>{try{sessionStorage.setItem(n,JSON.stringify(e))}catch{}},a=()=>i(r()),o=(e,t)=>{let n=r();n.open[t]=e,i(n)};t?.addEventListener(`click`,e=>{if(!(e.target instanceof Element))return;let t=e.target.closest(`summary`)?.closest(`details`);if(!t)return;let n=t.querySelector(`sl-sidebar-restore`),r=parseInt(n?.dataset.index||``);isNaN(r)||o(!t.open,r)}),addEventListener(`visibilitychange`,()=>{document.visibilityState===`hidden`&&a()});</script><div class="lg:sl-flex astro-lrzkfocr"><aside class="right-sidebar-container print:hidden astro-lrzkfocr"><div class="right-sidebar astro-lrzkfocr"><div class="lg:sl-hidden astro-qok35upx"><mobile-starlight-toc data-min-h="2" data-max-h="3" class="astro-66cqc7ze"><nav aria-labelledby="starlight__on-this-page--mobile" class="astro-66cqc7ze"><details id="starlight__mobile-toc" class="astro-66cqc7ze"><summary id="starlight__on-this-page--mobile" class="sl-flex astro-66cqc7ze"><span class="toggle sl-flex astro-66cqc7ze">On this page<svg aria-hidden="true" class="caret astro-66cqc7ze astro-hkc32dio" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="--sl-icon-size: 1rem;"><path d="m14.83 11.29-4.24-4.24a1 1 0 1 0-1.42 1.41L12.71 12l-3.54 3.54a1 1 0 0 0 0 1.41 1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.24-4.24a1.002 1.002 0 0 0 0-1.42Z"/></svg></span><span class="display-current astro-66cqc7ze"></span></summary><div class="dropdown astro-66cqc7ze"><ul class="isMobile astro-jugkfwgx" style="--depth: 0;"><li style="--depth: 0;" class="astro-jugkfwgx"><a href="#_top" style="--depth: 0;" class="astro-jugkfwgx"><span style="--depth: 0;" class="astro-jugkfwgx">Overview</span></a></li></ul></div></details></nav></mobile-starlight-toc><script type="module" src="/cube-releases/_astro/MobileTableOfContents.astro_astro_type_script_index_0_lang.C3fM4Kra.js"></script></div><div class="right-sidebar-panel sl-hidden lg:sl-block astro-qok35upx"><div class="sl-container astro-qok35upx"><starlight-toc data-min-h="2" data-max-h="3"><nav aria-labelledby="starlight__on-this-page"><h2 id="starlight__on-this-page">On this page</h2><ul class="astro-jugkfwgx" style="--depth: 0;"><li style="--depth: 0;" class="astro-jugkfwgx"><a href="#_top" style="--depth: 0;" class="astro-jugkfwgx"><span style="--depth: 0;" class="astro-jugkfwgx">Overview</span></a></li></ul></nav></starlight-toc><script type="module" src="/cube-releases/_astro/TableOfContents.astro_astro_type_script_index_0_lang.BpJaGz7G.js"></script></div></div></div></aside><div class="main-pane astro-lrzkfocr"><main data-pagefind-body class="astro-g5ptsecz" lang="en" dir="ltr"><div class="content-panel astro-a7po4psb"><div class="sl-container astro-a7po4psb"><div class="nb-pagetitle"><h1 id="_top">Known limits</h1><span class="nb-no">No. <b>032</b></span></div></div></div><div class="content-panel astro-a7po4psb"><div class="sl-container astro-a7po4psb"><div class="sl-markdown-content"><p>The known limits of The Cube 0.7.6, as its release notes list them.</p>
 <ul>
-<li><strong>The eval reports are those of 0.7.4, under a waiver.</strong> The core kit and the
-architecture, business, design, engineering, s3 and saas packs have a report
-made on 0.7.4 content (2026-12-14 and 2026-12-16), and the activation lane met
-all 16 cases then. 0.7.5 runs no eval against the model: one help line of the
-rendered Cube skill differs from what those reports judged (<code dir="auto">[default: alpha]</code>
-is now <code dir="auto">[default: beta]</code>), and the owner waived the seven units for this
-release. The reports stay the evidence.</li>
+<li><strong>The eval reports are those of 0.7.4.</strong> The core kit and the architecture,
+business, design, engineering, s3 and saas packs have a report made on 0.7.4
+content (2026-12-14 and 2026-12-16), and the activation lane met all 16 cases
+then. No eval against the model ran for 0.7.5 or 0.7.6. One help line of the
+rendered Cube skill, which the core kit 0.7.5 carries, differs from what those
+reports judged (<code dir="auto">[default: alpha]</code> is now <code dir="auto">[default: beta]</code>): the owner waived
+the seven units for 0.7.5. The core kit of 0.7.6 is the bundle of 0.7.5 byte
+for byte, and the packs are the bundles of 0.7.4, so 0.7.6 needs no waiver of
+its own. The reports stay the evidence.</li>
 <li><strong>A group J ERROR can turn a knowledge base red.</strong> A <code dir="auto">cross_module:</code> target
 that is no module or utility of the knowledge base and is not listed is an
-ERROR; list it under <code dir="auto">validate: { known_external_modules: [...] }</code>; see the
-entry on <code dir="auto">cube validate</code> above.</li>
+ERROR; list it under <code dir="auto">validate: { known_external_modules: [...] }</code> in <code dir="auto">kit.yml</code>.</li>
 <li><strong>On a Mac whose Xcode or Homebrew git your account owns, <code dir="auto">cube classify</code>,
 <code dir="auto">cube fork</code>, <code dir="auto">cube prune</code> and the key-trust check of <code dir="auto">cube adopt --kit</code>,
 <code dir="auto">cube pack add</code> and <code dir="auto">cube migrate plan --bundle</code> refuse git.</strong> Apple’s
@@ -127,14 +128,9 @@ world-writable folders is skipped on Windows, which has no such mode.</li>
 <li><strong>The Windows build is new, and little has run on a Windows machine.</strong> 0.7.6
 is the first release with a Windows build since 0.2.0, which has no git hooks
 and no <code dir="auto">cube self update</code> (0.7.5 left Windows out, see above). Its code is the
-code of 0.7.5. The Windows tests of 0.7.4 passed on GitHub’s Windows runner. On
-a Windows 11 machine of the team the 0.7.4 code first did not build (test code
-that only Unix can compile, and one function that is used only on Unix); after
-the fixes, which are in this release, it builds and 4,695 tests pass. One test
-still fails there: it asserts that the TEMP folder is inside the account’s
-profile, and it fails when TEMP names another folder. The team has not
-recorded a person who installed a Windows release with <code dir="auto">install.ps1</code> and then
-ran <code dir="auto">cube self update</code> on it, so report what you meet.</li>
+code of 0.7.5, and its tests passed on GitHub’s Windows runner. The team has
+not recorded a person who installed a Windows release with <code dir="auto">install.ps1</code> and
+then ran <code dir="auto">cube self update</code> on it, so report what you meet.</li>
 <li><strong>Windows needs Git for Windows for every account.</strong> The hooks and <code dir="auto">cube doctor</code> read protected git config only with Git for Windows’ own <code dir="auto">git.exe</code>
 under Program Files (<code dir="auto">Git\ucrt64\bin</code> from Git for Windows 2.56,
 <code dir="auto">Git\mingw64\bin</code> before it, or <code dir="auto">Git\clangarm64\bin</code> on Arm). A per-user Git
@@ -153,6 +149,13 @@ commit that is not the repository’s first commit count only when a key in
 where only your account commits, the checks run in your own clone and a
 pin in your global config is not tamper-proof; a gate repository closes
 that gap.</li>
+<li><strong>Signed acts are set up only on Linux.</strong> <code dir="auto">cube trust init</code> runs on Linux
+only: on macOS and Windows it refuses before it reads anything, says that
+signed acts are set up only on Linux so far, and exits 3. Run it on a Linux
+machine and commit its result. The hooks’ check of signatures has no
+Linux-only branch in the code, but no release has proven the setup on macOS
+or Windows, and on Windows pre-push cannot check a signature (see the next
+entry).</li>
 <li><strong>Signed acts on Windows.</strong> <code dir="auto">ssh-keygen</code> is not on the search path that
 <code dir="auto">cube</code> gives its programs on Windows. So in a knowledge base that opted in
 to signed acts, pre-push on Windows cannot check a signature and refuses a
