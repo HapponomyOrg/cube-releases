@@ -11,7 +11,7 @@ body:
       value: |
         The [docs](https://happonomyorg.github.io/cube-releases/) may already answer your question.
 
-        - **A security vulnerability** does not go here. Report it privately: see the [security policy](https://github.com/HapponomyOrg/cube-releases/security/policy).
+        - **A security vulnerability** does not go here. Ask for a private contact, with no details in the issue: see the [security policy](https://github.com/HapponomyOrg/cube-releases/security/policy).
         - Do not paste private content from your knowledge base.
   - type: textarea
     id: question

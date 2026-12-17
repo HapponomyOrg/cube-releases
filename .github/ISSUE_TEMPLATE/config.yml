@@ -5,9 +5,9 @@
 #
 # Only the three forms beside this file: a bug report, a feature request and
 # a question. A security vulnerability goes to the security policy, which
-# sends it to GitHub's private vulnerability reporting.
+# asks for a private contact in an issue with no details.
 blank_issues_enabled: false
 contact_links:
   - name: Report a security vulnerability
     url: https://github.com/HapponomyOrg/cube-releases/security/policy
-    about: Never in a public issue. Read the security policy, then report the vulnerability privately.
+    about: Never the details in a public issue. Read the security policy, then ask for a private contact.

@@ -11,7 +11,7 @@ body:
       value: |
         Thank you for the report.
 
-        - **A security vulnerability** does not go here. Report it privately: see the [security policy](https://github.com/HapponomyOrg/cube-releases/security/policy).
+        - **A security vulnerability** does not go here. Ask for a private contact, with no details in the issue: see the [security policy](https://github.com/HapponomyOrg/cube-releases/security/policy).
         - Read the [known limits](https://happonomyorg.github.io/cube-releases/alpha/known-limits/) first. A limit that is listed there is already known.
         - Do not paste private content from your knowledge base. The output of `cube doctor` shows paths on your machine: replace any part that you want to keep private.
   - type: input
