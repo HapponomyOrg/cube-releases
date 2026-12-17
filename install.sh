@@ -46,7 +46,7 @@
 # release lacks. It installs that release only when you run that command.
 #
 # Environment:
-#   CUBE_CHANNEL       alpha (the default), beta or stable
+#   CUBE_CHANNEL       beta (the default), alpha or stable
 #   CUBE_VERSION       install this version instead of the channel's newest:
 #                      the manifest's own version, or the earlier build it
 #                      names for your system ("last_builds"), checked the same
@@ -397,7 +397,7 @@ no_build() {
         exit 1
     fi
     options="CUBE_VERSION=$earlier"
-    [ "$CHANNEL" = alpha ] || options="CUBE_CHANNEL=$CHANNEL $options"
+    [ "$CHANNEL" = beta ] || options="CUBE_CHANNEL=$CHANNEL $options"
     printf 'install.sh: %s\n' "the newest earlier release with a build for $system is cube $earlier; to install it, run:" >&2
     printf 'install.sh:   %s\n' "curl -fsSL $CUBE_SITE/install.sh | $options sh" >&2
     major=${earlier%%.*}
@@ -772,7 +772,7 @@ sweep_stale() {
 }
 
 main() {
-    CHANNEL=${CUBE_CHANNEL:-alpha}
+    CHANNEL=${CUBE_CHANNEL:-beta}
     case "$CHANNEL" in
         alpha | beta | stable) ;;
         *) die "CUBE_CHANNEL must be alpha, beta or stable, not '$CHANNEL'" ;;

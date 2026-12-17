@@ -45,7 +45,7 @@
 # command.
 #
 # Environment:
-#   CUBE_CHANNEL       alpha (the default), beta or stable
+#   CUBE_CHANNEL       beta (the default), alpha or stable
 #   CUBE_VERSION       install this version instead of the channel's newest:
 #                      the manifest's own version, or the earlier Windows
 #                      build it names ("last_builds"), checked the same way;
@@ -210,7 +210,7 @@
         Stop-Install "The Cube has no build for Windows $arch; builds exist for Windows x86_64, Linux (x86_64, aarch64) and macOS (arm64, x86_64)"
     }
 
-    $channel = 'alpha'
+    $channel = 'beta'
     if ($env:CUBE_CHANNEL) { $channel = $env:CUBE_CHANNEL }
     if ($channel -cnotmatch '^(alpha|beta|stable)$') {
         Stop-Install "CUBE_CHANNEL must be alpha, beta or stable, not '$channel'"
@@ -339,7 +339,7 @@
             Write-Step "error: cube $version has no build for Windows (${target}): the release left Windows out, as its build or its tests failed; nothing was installed, and a cube installed before keeps working (release notes: https://github.com/$releasesRepo/releases/tag/$tag)"
             if ($earlier) {
                 $options = "`$env:CUBE_VERSION = '$earlier'; "
-                if ($channel -cne 'alpha') { $options = "`$env:CUBE_CHANNEL = '$channel'; " + $options }
+                if ($channel -cne 'beta') { $options = "`$env:CUBE_CHANNEL = '$channel'; " + $options }
                 Write-Step "the newest earlier release with a build for Windows is cube $earlier; to install it, run:"
                 Write-Step "  ${options}irm $CubeSite/install.ps1 | iex; Remove-Item Env:CUBE_VERSION"
                 $parts = $earlier.Split('.')
