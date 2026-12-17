@@ -11,9 +11,9 @@ This policy covers The Cube: the programs `cube`, `cube-index`,
 `cube-graph`, `cube-audit`, `cube-archive`, `cube-ghost`, `cube-ledger`,
 `cube-reconcile`, `cube-arch-check` and `cube-validate`,
 the installers and the uninstallers, the signed channel
-manifests, the core kit, the three layer packs (architecture, business and
-engineering) and the site at
-https://happonomyorg.github.io/cube-releases.
+manifests, the core kit, the six packs (architecture, business, design,
+engineering and saas, which are MIT-0, and s3, which is CC BY-SA 4.0) and the
+site at https://happonomyorg.github.io/cube-releases.
 
 ## Report a vulnerability
 
