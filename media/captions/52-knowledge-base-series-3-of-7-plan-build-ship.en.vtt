@@ -1,0 +1,187 @@
+WEBVTT
+
+00:00:01.780 --> 00:00:05.180
+We tried to start with
+sharing the list. Refused.
+
+00:00:06.540 --> 00:00:09.700
+You can't share a list
+before anyone can sign in.
+
+00:00:09.780 --> 00:00:12.540
+The plan knows that.
+Because we wrote it down.
+
+00:00:13.480 --> 00:00:18.620
+Pantry has three specs, and all three
+are ready. So: what do we build first?
+
+00:00:19.700 --> 00:00:21.460
+Ask. One command.
+
+00:00:22.660 --> 00:00:27.180
+Buildable next: sign in. The other two
+are waiting, and it says what for.
+
+00:00:29.020 --> 00:00:34.380
+That order isn't a guess.
+Each spec names what it needs first.
+
+00:00:34.420 --> 00:00:36.540
+The Cube only reads it back.
+
+00:00:38.507 --> 00:00:39.827
+Now the build.
+
+00:00:40.107 --> 00:00:44.987
+First, tell The Cube where the code lives,
+and which branch counts as shipped.
+
+00:00:46.627 --> 00:00:51.427
+Then, in the code folder, we open
+Claude Code and type one command.
+
+00:00:51.907 --> 00:00:53.987
+Build, and the number of the spec.
+
+00:00:55.307 --> 00:00:59.447
+It doesn't start typing code.
+It reads the spec.
+
+00:00:59.927 --> 00:01:03.367
+It checks the knowledge base.
+It opens a build record.
+
+00:01:04.327 --> 00:01:09.327
+And then it stops. With a plan.
+
+00:01:09.687 --> 00:01:13.927
+One new file. The checks it will run.
+And nothing built yet.
+
+00:01:16.067 --> 00:01:17.027
+The plan is right.
+
+00:01:17.427 --> 00:01:21.957
+So sign-in moves to building,
+and the answer goes back: approved.
+
+00:01:23.827 --> 00:01:24.867
+Now it builds.
+
+00:01:25.267 --> 00:01:27.107
+It hands the work to a builder,
+
+00:01:27.187 --> 00:01:30.467
+checks the builder's report
+against the record, and commits.
+
+00:01:31.427 --> 00:01:33.987
+One file, named for its spec.
+
+00:01:37.510 --> 00:01:40.380
+And here it is! Pantry's first screen.
+
+00:01:41.060 --> 00:01:42.220
+Type an address.
+
+00:01:43.400 --> 00:01:45.640
+The mail appears right on the page:
+
+00:01:45.720 --> 00:01:48.960
+this sample has no server,
+so nothing is really sent.
+
+00:01:49.820 --> 00:01:51.660
+Open the link... and you're in.
+
+00:01:53.430 --> 00:01:57.380
+From a page in a folder,
+to a screen you can use.
+
+00:01:59.180 --> 00:02:04.390
+The code's written. Before we call it
+shipped, one thing: say what was built.
+
+00:02:05.540 --> 00:02:08.460
+The Cube drafts a note from
+the code that changed.
+
+00:02:13.020 --> 00:02:17.480
+Three answers. Planned:
+send a link by mail.
+
+00:02:17.760 --> 00:02:24.140
+Built: the mail is shown on the page.
+Why: no server, in this sample.
+
+00:02:25.560 --> 00:02:29.100
+A small difference.
+And now it's written down.
+
+00:02:33.473 --> 00:02:39.153
+Merge the work into main. And ask
+what's ready to ship. One spec.
+
+00:02:40.753 --> 00:02:42.033
+Ship it.
+
+00:02:42.473 --> 00:02:43.043
+Shipped!
+
+00:02:45.993 --> 00:02:49.153
+Now ask again what's buildable. The list!
+
+00:02:50.233 --> 00:02:52.913
+It was waiting on sign-in. Now it's free.
+
+00:02:54.323 --> 00:02:57.113
+And the whole life of
+that spec is on record.
+
+00:02:57.153 --> 00:02:59.553
+Every step, and the name that took it.
+
+00:03:02.307 --> 00:03:08.707
+Three things to know. Shipped can't
+be typed in. Only ship sets it.
+
+00:03:10.947 --> 00:03:13.667
+Ship reads your commit
+messages and your branch.
+
+00:03:13.987 --> 00:03:17.467
+It doesn't read your code,
+and it doesn't run your tests.
+
+00:03:17.827 --> 00:03:24.387
+So shipped means: merged, and written up.
+Whether it works is still yours to check.
+
+00:03:24.837 --> 00:03:28.467
+And the build command wants a
+little setting up, the first time.
+
+00:03:28.547 --> 00:03:29.617
+It's on the screen now.
+
+00:03:33.467 --> 00:03:36.217
+So. Status tells you what to build next.
+
+00:03:36.867 --> 00:03:40.057
+The build starts from the spec,
+and stops for a plan.
+
+00:03:40.667 --> 00:03:43.627
+And you say what was built,
+before you ship.
+
+00:03:44.627 --> 00:03:47.777
+Next: the code does something
+the plan never said.
+
+00:03:48.547 --> 00:03:49.347
+The Cube.
+
+00:03:49.907 --> 00:03:51.347
+Write it down once.

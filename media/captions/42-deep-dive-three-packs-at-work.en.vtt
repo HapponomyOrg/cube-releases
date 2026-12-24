@@ -1,0 +1,312 @@
+WEBVTT
+
+00:00:01.580 --> 00:00:04.080
+Three kinds of work. Three packs.
+
+00:00:04.620 --> 00:00:09.380
+Each one gives the work a form. And two
+of them keep a line for you to sign.
+
+00:00:09.740 --> 00:00:13.980
+First, architecture.
+This pack gives a decision a form.
+
+00:00:15.360 --> 00:00:16.880
+A numbered page.
+
+00:00:16.960 --> 00:00:22.000
+What was decided, why it matters,
+and how you'd notice if somebody broke it.
+
+00:00:22.080 --> 00:00:27.230
+It starts as proposed. Your agent can
+write it. Your agent can argue for it.
+
+00:00:27.840 --> 00:00:30.720
+Then the agent tries to
+accept its own proposal.
+
+00:00:32.260 --> 00:00:37.740
+Refused. An agent drafts the
+record. A person moves it on.
+
+00:00:39.620 --> 00:00:43.220
+Nothing was written.
+The page still says: proposed.
+
+00:00:43.860 --> 00:00:45.860
+So I read it, and I accept it.
+
+00:00:46.260 --> 00:00:50.370
+The same move, under my name.
+And now it says: accepted.
+
+00:00:52.060 --> 00:00:54.380
+What keeps a decision
+attached to the work?
+
+00:00:54.860 --> 00:00:57.740
+Your specs can point at the
+folder where the records live.
+
+00:00:58.180 --> 00:01:01.500
+Now say someone tidies up,
+and renames that folder.
+
+00:01:01.980 --> 00:01:06.300
+Every page that pointed there is an
+error, and the commit is refused!
+
+00:01:08.430 --> 00:01:11.100
+Put the folder back,
+and the check is clean again.
+
+00:01:12.940 --> 00:01:16.860
+One honest detail.
+The link goes to the folder.
+
+00:01:17.340 --> 00:01:20.490
+Take out a single record,
+and this link won't tell you.
+
+00:01:21.620 --> 00:01:26.020
+Want a second opinion? The pack
+brings a reviewer, for Claude Code.
+
+00:01:26.100 --> 00:01:29.170
+It reads a change against
+your records, and it reports.
+
+00:01:29.700 --> 00:01:33.700
+It doesn't approve anything.
+And it only runs when you ask.
+
+00:01:34.813 --> 00:01:38.373
+The second pack is for any
+product that people sign in to.
+
+00:01:38.863 --> 00:01:42.573
+Those products need the same
+boring parts. A way in.
+
+00:01:42.653 --> 00:01:48.053
+A way back in, when the password's gone.
+Settings. Billing. Legal pages.
+
+00:01:48.543 --> 00:01:52.773
+The SaaS pack carries thirty-eight
+of them, already drafted as specs.
+
+00:01:54.533 --> 00:01:56.293
+You don't take all thirty-eight.
+
+00:01:56.373 --> 00:02:01.173
+You pick the ones your product needs,
+and each copy becomes a page of your own.
+
+00:02:01.213 --> 00:02:05.973
+The open questions stay open. Which
+payment provider? That's still your call.
+
+00:02:07.413 --> 00:02:11.693
+Then ask what's still missing.
+The command is: cube audit.
+
+00:02:13.193 --> 00:02:16.253
+It reads your specs,
+and compares them with a checklist.
+
+00:02:16.653 --> 00:02:20.333
+Read the top of the list first.
+Blocking. Registering.
+
+00:02:20.653 --> 00:02:25.133
+Signing in. Getting back in.
+A page for when nothing's found.
+
+00:02:26.453 --> 00:02:30.613
+The parts nobody brags about...
+and nobody can do without.
+
+00:02:31.493 --> 00:02:34.453
+So I take one off the shelf:
+reset password.
+
+00:02:34.853 --> 00:02:37.653
+I mark it as planned for
+this app, and I ask again.
+
+00:02:39.773 --> 00:02:43.103
+One box ticked! It moved
+from missing to covered.
+
+00:02:45.233 --> 00:02:49.813
+Two things to know. It reads your
+plans, not your running app.
+
+00:02:50.213 --> 00:02:53.573
+A ticked box means planned.
+It doesn't mean built.
+
+00:02:54.283 --> 00:02:57.573
+And it only tells you.
+It never stops a commit.
+
+00:02:58.763 --> 00:03:00.733
+There's no signature line in this pack.
+
+00:03:00.933 --> 00:03:04.133
+What you build first is
+simply yours to choose.
+
+00:03:05.247 --> 00:03:08.167
+The third pack isn't
+about software at all.
+
+00:03:08.527 --> 00:03:12.447
+S three is short for
+Sociocracy three point zero:
+
+00:03:12.487 --> 00:03:15.407
+a way for a group to
+decide things together.
+
+00:03:15.487 --> 00:03:17.487
+This pack keeps the group's logbook.
+
+00:03:18.697 --> 00:03:23.687
+It has six kinds of page. A driver:
+why something needs deciding.
+
+00:03:24.157 --> 00:03:28.167
+A domain, a circle, a role:
+who looks after what.
+
+00:03:28.637 --> 00:03:34.007
+An agreement: what was decided.
+And an evaluation: did it work?
+
+00:03:35.017 --> 00:03:38.667
+Say some neighbours share a workshop,
+and the tools come back late.
+
+00:03:38.907 --> 00:03:39.867
+That's a driver.
+
+00:03:40.267 --> 00:03:45.417
+It gets a number, and the form asks for
+the facts, the effect, and why it matters.
+
+00:03:46.867 --> 00:03:51.147
+Now someone skips ahead, and starts
+a rule with no reason attached.
+
+00:03:52.527 --> 00:03:57.007
+Refused. An agreement has to
+name the driver it answers.
+
+00:03:59.687 --> 00:04:06.367
+So: tools come back within seven days.
+It answers driver one. Proposed, for now.
+
+00:04:06.647 --> 00:04:08.947
+I try to accept it.
+
+00:04:09.227 --> 00:04:12.227
+Not yet. It needs a review date first.
+
+00:04:14.307 --> 00:04:18.707
+I like that one. Nothing is agreed
+without a day to look at it again.
+
+00:04:18.827 --> 00:04:20.787
+So we pick a day in June.
+
+00:04:20.867 --> 00:04:27.107
+Then the agent tries. Refused.
+Consent is a person's move.
+
+00:04:27.267 --> 00:04:32.267
+So I make it myself... and it's accepted!
+
+00:04:32.347 --> 00:04:34.827
+And one habit of a good logbook.
+
+00:04:34.907 --> 00:04:37.947
+Take a page out, and its
+number isn't handed out again.
+
+00:04:38.347 --> 00:04:41.707
+Driver two is gone. The next one is three.
+
+00:04:42.813 --> 00:04:46.213
+We're building more packs.
+These are not released.
+
+00:04:46.633 --> 00:04:48.933
+What you see now is our own trial.
+
+00:04:48.973 --> 00:04:52.173
+The organisations are invented,
+and so is the data.
+
+00:04:53.053 --> 00:04:58.193
+A lab notebook. Something was weighed
+on a balance past its calibration date.
+
+00:04:58.273 --> 00:05:00.833
+The check named the balance, and the date.
+
+00:05:03.283 --> 00:05:05.233
+A product security file.
+
+00:05:05.313 --> 00:05:09.393
+A small vendor was about to promise
+updates until a certain day.
+
+00:05:09.513 --> 00:05:13.513
+Too short, said the pack's rule.
+And the move was refused.
+
+00:05:16.323 --> 00:05:21.313
+The same idea, both times. The work
+gets a form, and the form gets read.
+
+00:05:22.983 --> 00:05:26.103
+Back to the three you can
+use today. And one limit.
+
+00:05:26.713 --> 00:05:30.073
+The Cube goes by the name each step gives.
+
+00:05:30.313 --> 00:05:33.553
+An agent that hides its
+name would pass as you.
+
+00:05:34.573 --> 00:05:37.433
+If that worries you, turn on signed acts.
+
+00:05:37.633 --> 00:05:40.433
+Then a person's move needs
+a person's signature,
+
+00:05:40.513 --> 00:05:42.833
+and a push without it is refused.
+
+00:05:44.713 --> 00:05:47.393
+So. Three packs, and one idea.
+
+00:05:47.943 --> 00:05:49.173
+A form for the work.
+
+00:05:49.713 --> 00:05:51.073
+Rules to check it by.
+
+00:05:51.613 --> 00:05:53.473
+And the decisions stay with you.
+
+00:05:54.403 --> 00:05:55.053
+The Cube.
+
+00:05:55.603 --> 00:05:58.573
+The work has a form, and you keep the pen.

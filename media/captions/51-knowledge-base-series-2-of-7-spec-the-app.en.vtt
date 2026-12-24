@@ -1,0 +1,206 @@
+WEBVTT
+
+00:00:01.660 --> 00:00:06.020
+I said this plan was ready.
+And The Cube said: not yet.
+
+00:00:06.680 --> 00:00:12.080
+By the end of this video you'll know what
+it wanted. And what it will never ask.
+
+00:00:13.200 --> 00:00:16.120
+Last time, we made a
+knowledge base for Pantry:
+
+00:00:16.160 --> 00:00:18.680
+a shopping list that a household shares.
+
+00:00:18.720 --> 00:00:20.720
+It's empty. Let's plan.
+
+00:00:22.030 --> 00:00:23.240
+Two words first.
+
+00:00:23.590 --> 00:00:28.120
+A module is one part of the app.
+Ours is the shared list.
+
+00:00:28.770 --> 00:00:33.520
+A spec is one piece of work.
+Small enough to build in one go.
+
+00:00:33.890 --> 00:00:39.240
+We'll write three specs. Sign in.
+The list. And: share the list.
+
+00:00:40.300 --> 00:00:44.180
+No command writes a spec for you.
+The kit gives you the forms.
+
+00:00:45.360 --> 00:00:49.320
+You copy a form and fill it in.
+Or you ask your agent to draft it.
+
+00:00:49.520 --> 00:00:52.360
+We'll do it by hand,
+so you see every piece.
+
+00:00:53.920 --> 00:00:57.120
+Now check. Three errors!
+
+00:00:58.650 --> 00:01:02.320
+An empty form is not a plan.
+And The Cube can tell.
+
+00:01:03.200 --> 00:01:08.190
+Try to commit it anyway. Refused.
+
+00:01:08.260 --> 00:01:12.020
+That's the main rule here:
+a commit may not add an error.
+
+00:01:13.493 --> 00:01:16.013
+So we fill them in. Here's sign-in.
+
+00:01:17.293 --> 00:01:19.373
+What it is, in one sentence.
+
+00:01:20.213 --> 00:01:24.773
+Who wants it, and why.
+And what it needs first.
+
+00:01:26.243 --> 00:01:31.143
+Check again. Zero.
+And now the commit is allowed.
+
+00:01:33.253 --> 00:01:37.133
+Three specs. Each one is an idea.
+
+00:01:37.473 --> 00:01:39.773
+A spec moves through five states.
+
+00:01:40.333 --> 00:01:46.293
+Idea. Specced. Ready. Building. Shipped.
+
+00:01:46.373 --> 00:01:52.193
+Can we jump straight to ready?
+No. There's no such step.
+
+00:01:52.353 --> 00:01:53.913
+One state at a time.
+
+00:01:55.723 --> 00:01:58.633
+For a small change, there's a short way.
+
+00:01:58.713 --> 00:02:02.793
+One command sets one value,
+and commits it.
+
+00:02:03.113 --> 00:02:06.793
+Now: ready. And here's our refusal.
+
+00:02:08.133 --> 00:02:11.673
+It asks a fair question.
+How would anyone know this is done?
+
+00:02:13.133 --> 00:02:19.853
+So we add one. And while we're there,
+we write down a question we still have.
+
+00:02:20.133 --> 00:02:22.993
+Ready? Refused again!
+
+00:02:23.773 --> 00:02:25.573
+A question is still open.
+
+00:02:26.803 --> 00:02:29.593
+Could we just tick it off? We tried.
+
+00:02:29.873 --> 00:02:35.033
+Marked as answered, with no
+answer: that's refused too.
+
+00:02:35.193 --> 00:02:38.533
+So we write the answer.
+
+00:02:38.613 --> 00:02:41.473
+And now... ready!
+
+00:02:41.613 --> 00:02:42.753
+With a name on it.
+
+00:02:44.427 --> 00:02:48.747
+Ready means something.
+From here on, the plan is locked.
+
+00:02:50.027 --> 00:02:52.847
+The short way? Refused.
+
+00:02:54.027 --> 00:02:58.067
+Edit it by hand? The commit is refused.
+
+00:02:59.367 --> 00:03:01.097
+And there is no step back.
+
+00:03:03.307 --> 00:03:05.667
+A locked plan can still change.
+
+00:03:05.707 --> 00:03:11.987
+But in the open: through a note, that a
+person accepts. That's video fifty-three.
+
+00:03:12.197 --> 00:03:15.347
+And every move is kept,
+with the name that made it.
+
+00:03:17.097 --> 00:03:23.577
+Look at the folder now. One module. Three
+specs. Each with a page a person can read.
+
+00:03:25.847 --> 00:03:29.047
+Now, what ready does not promise.
+
+00:03:29.917 --> 00:03:31.947
+It checks that the pieces are there.
+
+00:03:32.027 --> 00:03:34.217
+It doesn't judge whether
+your plan is any good.
+
+00:03:35.427 --> 00:03:41.357
+This one says: it works. That's
+a criterion. It went to ready.
+
+00:03:42.967 --> 00:03:48.667
+And an agent can make this move as
+well. The Cube doesn't refuse it.
+
+00:03:48.747 --> 00:03:50.987
+It puts it in your inbox,
+for you to look at.
+
+00:03:52.827 --> 00:03:56.367
+If you want ready to ask for more,
+you can add your own rule.
+
+00:03:56.447 --> 00:03:59.267
+We do that in video fifty-five.
+
+00:03:59.347 --> 00:04:03.347
+So, three things. A spec
+starts as a form you fill in.
+
+00:04:03.827 --> 00:04:05.867
+Ready checks that the pieces are there.
+
+00:04:06.207 --> 00:04:08.947
+And from ready on, the plan is locked.
+
+00:04:09.267 --> 00:04:12.787
+Next: we plan the order, build, and ship.
+
+00:04:13.187 --> 00:04:13.907
+The Cube.
+
+00:04:14.387 --> 00:04:15.827
+Write it down once.

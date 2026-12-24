@@ -1,0 +1,213 @@
+WEBVTT
+
+00:00:01.860 --> 00:00:05.420
+One of us says product.
+One of us says item.
+
+00:00:05.840 --> 00:00:08.850
+And the agent? It uses
+whichever it read last.
+
+00:00:09.360 --> 00:00:13.540
+Two words for one thing. It starts small.
+
+00:00:13.700 --> 00:00:17.260
+Then both are in your plans.
+And then both are in your code.
+
+00:00:17.940 --> 00:00:21.540
+So agree on the words once,
+and write them where they're checked.
+
+00:00:21.620 --> 00:00:24.260
+Your knowledge base already
+has a place for that.
+
+00:00:24.750 --> 00:00:29.340
+Conventions are pages. For people,
+and for agents, to read.
+
+00:00:29.420 --> 00:00:32.300
+How you name things. Where data lives.
+
+00:00:32.340 --> 00:00:35.300
+The kit brings a skill that
+helps your agent write them.
+
+00:00:35.660 --> 00:00:40.700
+One of those pages is different.
+The word list. That one is checked.
+
+00:00:40.780 --> 00:00:44.460
+Here's a spec that names an
+event. Product purchased.
+
+00:00:45.240 --> 00:00:49.130
+With no word list, that name
+isn't judged. Zero errors.
+
+00:00:50.280 --> 00:00:55.920
+Now we write our list. Our things:
+item, shopping list, person.
+
+00:00:56.040 --> 00:00:58.400
+Our verbs: added, and bought.
+
+00:01:00.780 --> 00:01:05.880
+Check again. An error!
+Product is not one of our words.
+
+00:01:05.920 --> 00:01:08.580
+And it says what to write: item.
+
+00:01:08.790 --> 00:01:12.100
+Try to commit it anyway? Refused.
+
+00:01:12.300 --> 00:01:16.020
+We fix the thing. Now it wants our verb.
+
+00:01:16.100 --> 00:01:20.260
+Item bought. Zero errors. Allowed!
+
+00:01:21.727 --> 00:01:28.487
+Second tool: retire a word. We used to
+say shopping basket. We don't anymore.
+
+00:01:29.047 --> 00:01:33.127
+One entry in the rule book:
+the word, and what we say now.
+
+00:01:36.087 --> 00:01:39.787
+Use it again in a spec,
+and the check tells you.
+
+00:01:39.867 --> 00:01:41.907
+With your own hint as the fix.
+
+00:01:42.647 --> 00:01:44.567
+And that commit is refused.
+
+00:01:46.107 --> 00:01:49.307
+Now the limit, and it's an important one.
+
+00:01:49.387 --> 00:01:54.307
+The Cube checks the words you listed.
+Event names, and retired words.
+
+00:01:54.587 --> 00:01:57.447
+It does not police your style.
+
+00:01:57.527 --> 00:02:02.087
+This sentence mixes three ways
+of writing a name. Zero errors.
+
+00:02:03.247 --> 00:02:06.527
+Words are half of it.
+The other half is why.
+
+00:02:06.847 --> 00:02:12.327
+Why one database? Why sign in by email?
+A decision record holds that.
+
+00:02:12.907 --> 00:02:17.267
+The core kit has no form for one.
+The architecture pack adds it.
+
+00:02:18.047 --> 00:02:21.727
+You add the pack, read what it
+brings, and commit it yourself.
+
+00:02:23.127 --> 00:02:25.687
+Video forty-one shows that step slowly.
+
+00:02:26.567 --> 00:02:29.207
+Now the same command
+gives us a numbered page.
+
+00:02:30.127 --> 00:02:33.247
+We fill it in: the decision,
+and the reason.
+
+00:02:34.647 --> 00:02:38.607
+An agent may draft a decision.
+It may not accept one.
+
+00:02:39.767 --> 00:02:41.727
+That step is a person's.
+
+00:02:42.887 --> 00:02:47.727
+Now a spec can say what it rests on.
+One line, pointing at the decision.
+
+00:02:48.367 --> 00:02:50.507
+And that pointer is kept honest.
+
+00:02:51.197 --> 00:02:56.887
+Try to delete the decision:
+refused. A spec rests on it.
+
+00:02:56.967 --> 00:03:00.467
+Point at a page that
+isn't there: an error.
+
+00:03:00.787 --> 00:03:03.507
+Rename the decision: the pointer follows!
+
+00:03:06.347 --> 00:03:10.707
+Does your code follow the decision?
+This record can't tell you.
+
+00:03:11.277 --> 00:03:15.167
+A person reads it. Or an agent,
+when you ask it to.
+
+00:03:15.577 --> 00:03:16.487
+And one tip.
+
+00:03:16.727 --> 00:03:21.487
+After the first decision, every spec is
+asked to name the decisions it rests on.
+
+00:03:22.327 --> 00:03:26.067
+On a locked spec,
+adding that line is an error.
+
+00:03:26.147 --> 00:03:28.347
+So write your first decisions early.
+
+00:03:29.227 --> 00:03:30.627
+Now look at the folder.
+
+00:03:31.687 --> 00:03:37.827
+Our specs. Our words. Our decision.
+
+00:03:40.507 --> 00:03:42.787
+And the notes on what was really built.
+
+00:03:44.927 --> 00:03:48.137
+A new teammate starts here.
+So does a new agent.
+
+00:03:48.907 --> 00:03:50.427
+Not in an old chat.
+
+00:03:51.193 --> 00:03:55.233
+So, three things. A word list
+makes your event names checked.
+
+00:03:55.703 --> 00:03:58.393
+A retired word is caught
+when it comes back.
+
+00:03:58.733 --> 00:04:01.633
+And a decision is a page
+your specs can point at.
+
+00:04:02.273 --> 00:04:05.113
+Next: we make the rules our own.
+
+00:04:05.473 --> 00:04:06.193
+The Cube.
+
+00:04:06.753 --> 00:04:08.273
+Write it down once.

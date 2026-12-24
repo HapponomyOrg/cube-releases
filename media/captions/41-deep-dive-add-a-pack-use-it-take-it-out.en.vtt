@@ -1,0 +1,202 @@
+WEBVTT
+
+00:00:01.660 --> 00:00:05.340
+Someone took a pack out.
+And the commit was refused.
+
+00:00:05.720 --> 00:00:08.300
+By the end of this video, you'll know why.
+
+00:00:08.460 --> 00:00:10.520
+And you'll know how to
+add a pack yourself.
+
+00:00:11.500 --> 00:00:16.620
+Let's start with the quick way in:
+a preset. That's a named list of packs.
+
+00:00:16.860 --> 00:00:18.060
+There are three of them.
+
+00:00:18.380 --> 00:00:21.100
+Minimal: the core kit, alone.
+
+00:00:21.340 --> 00:00:25.900
+Product team: business, architecture,
+engineering, and design.
+
+00:00:26.060 --> 00:00:29.420
+And SaaS: those four, plus the SaaS pack.
+
+00:00:29.820 --> 00:00:32.860
+You name the preset once,
+when you make the knowledge base.
+
+00:00:33.900 --> 00:00:37.820
+The packs come built into The Cube.
+So you have nothing to download for them.
+
+00:00:39.100 --> 00:00:41.900
+Already have a knowledge
+base? Add a pack later!
+
+00:00:42.140 --> 00:00:47.500
+Type: cube, pack, add. And then
+its name. I'm adding architecture.
+
+00:00:49.220 --> 00:00:51.900
+Now look at what changed. New files.
+
+00:00:52.800 --> 00:00:56.180
+And in the rule book,
+one new line. It names the pack.
+
+00:00:57.460 --> 00:01:02.260
+The Cube did not commit this.
+It says so: commit these yourself.
+
+00:01:02.710 --> 00:01:04.340
+So read the change first.
+
+00:01:04.500 --> 00:01:08.820
+A pack brings rules, and which
+rules you live by is your decision.
+
+00:01:08.900 --> 00:01:11.300
+Then commit. And it's allowed!
+
+00:01:13.093 --> 00:01:15.403
+So what did you get? Three things.
+
+00:01:16.093 --> 00:01:18.133
+Forms: new kinds of pages.
+
+00:01:18.613 --> 00:01:20.973
+Rules: checks for those pages.
+
+00:01:21.173 --> 00:01:24.163
+And skills: guidance
+that your agent reads.
+
+00:01:25.293 --> 00:01:28.173
+Each skill carries the
+name of its pack in front.
+
+00:01:28.213 --> 00:01:30.013
+So you can always see where it came from.
+
+00:01:31.533 --> 00:01:33.813
+One thing to do, once.
+
+00:01:34.093 --> 00:01:37.933
+Open Claude Code in this folder,
+and accept its trust question.
+
+00:01:38.413 --> 00:01:41.373
+Until you do, it doesn't
+load the skills of a pack.
+
+00:01:42.533 --> 00:01:45.813
+Now let's use it!
+Ask for a new decision record.
+
+00:01:46.293 --> 00:01:49.253
+You get the pack's form,
+with the next free number on it.
+
+00:01:49.413 --> 00:01:51.173
+And its state: proposed.
+
+00:01:52.173 --> 00:01:56.493
+This page, The Cube does commit
+for you. It's a page, not a rule.
+
+00:01:56.963 --> 00:02:00.733
+The blanks? Those are still blank.
+Filling them in is the work.
+
+00:02:02.093 --> 00:02:05.993
+Now run a check. Your new page
+is read with the pack's rules.
+
+00:02:06.873 --> 00:02:08.233
+Zero errors!
+
+00:02:08.433 --> 00:02:13.073
+One warning: a page that could point
+at your decisions, and doesn't yet.
+
+00:02:14.140 --> 00:02:18.040
+And taking a pack out?
+You can. One command does it.
+
+00:02:18.460 --> 00:02:22.000
+But look at what it means.
+The pack's rules go too.
+
+00:02:22.240 --> 00:02:24.520
+From now on, less is checked.
+
+00:02:25.480 --> 00:02:31.640
+So a plain commit... is refused.
+That's the refusal you saw at the start.
+
+00:02:32.320 --> 00:02:37.200
+The Cube treats this as a rule change.
+And a rule change is a person's act.
+
+00:02:38.340 --> 00:02:40.280
+It even gives you the line to add.
+
+00:02:40.360 --> 00:02:45.030
+One line, at the end of your commit
+message. It says: I mean this.
+
+00:02:47.240 --> 00:02:49.600
+With that line, the commit goes through.
+
+00:02:50.940 --> 00:02:55.320
+If your agent meets this refusal,
+it should stop, and hand the line to you.
+
+00:02:56.160 --> 00:02:58.580
+And the pages you wrote? They stay.
+
+00:02:58.620 --> 00:03:02.740
+They're plain files now, and the
+pack's rules don't read them anymore.
+
+00:03:02.780 --> 00:03:06.300
+The Cube tells you how
+many there are. Here, one.
+
+00:03:07.440 --> 00:03:10.180
+Add the pack again,
+and those pages are checked again.
+
+00:03:11.500 --> 00:03:12.860
+One thing to know.
+
+00:03:13.410 --> 00:03:17.460
+The skills are plain pages,
+installed where your agents can find them.
+
+00:03:17.660 --> 00:03:21.180
+The checks and the hooks run on
+your commits, whoever wrote them.
+
+00:03:22.140 --> 00:03:26.720
+So, three things. Start with a
+preset, or add a pack later.
+
+00:03:27.200 --> 00:03:29.280
+You read the change, and you commit it.
+
+00:03:29.820 --> 00:03:32.320
+And taking a pack out is a rule change.
+
+00:03:32.870 --> 00:03:33.520
+The Cube.
+
+00:03:34.130 --> 00:03:36.400
+Take what you need. Leave the rest.

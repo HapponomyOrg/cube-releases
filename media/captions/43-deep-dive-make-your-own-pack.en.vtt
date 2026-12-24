@@ -1,0 +1,464 @@
+WEBVTT
+
+00:00:01.740 --> 00:00:04.100
+"Learn Spanish" is not a project.
+
+00:00:04.440 --> 00:00:07.940
+It has no deadline.
+And The Cube just told me so.
+
+00:00:08.360 --> 00:00:12.620
+The thing is, a fresh knowledge base
+doesn't know what a project is.
+
+00:00:13.070 --> 00:00:16.180
+I taught it that.
+With a pack I wrote myself.
+
+00:00:16.940 --> 00:00:21.580
+So let's build that pack, starting from
+an empty folder. You can type along.
+
+00:00:21.900 --> 00:00:27.380
+First, the pack. Then a skill for your
+agent, with your team's own rules in it.
+
+00:00:27.720 --> 00:00:31.900
+And at the end: what to ask before
+you trust a pack from someone else.
+
+00:00:32.860 --> 00:00:34.220
+The method first.
+
+00:00:34.260 --> 00:00:38.540
+It's called Para, and it sorts
+everything you keep into four places.
+
+00:00:38.880 --> 00:00:41.820
+Projects have an outcome, and a deadline.
+
+00:00:41.900 --> 00:00:45.500
+Areas have a standard you
+keep up, and no end date.
+
+00:00:45.580 --> 00:00:48.140
+Resources are topics you care about.
+
+00:00:48.280 --> 00:00:51.740
+And the archive holds whatever
+isn't active any more.
+
+00:00:51.820 --> 00:00:56.860
+One rule carries most of the weight.
+A project has a deadline.
+
+00:00:56.940 --> 00:00:59.180
+Without one, it's an area.
+
+00:00:59.260 --> 00:01:04.300
+In a book, that's good advice.
+And good advice is easy to skip.
+
+00:01:04.440 --> 00:01:07.100
+A pack is where it turns into a rule.
+
+00:01:07.180 --> 00:01:09.180
+You write down three things.
+
+00:01:09.320 --> 00:01:10.620
+The kind of page.
+
+00:01:10.760 --> 00:01:12.300
+The states it moves through.
+
+00:01:12.380 --> 00:01:14.060
+And what a move needs.
+
+00:01:14.947 --> 00:01:20.307
+I keep my own notes in one folder,
+called life. One command sets it up.
+
+00:01:21.547 --> 00:01:25.987
+Now the skeleton. One more command,
+and there's a folder for the pack.
+
+00:01:26.867 --> 00:01:30.627
+In it: a pack file,
+an example skill, and a read-me.
+
+00:01:31.187 --> 00:01:36.427
+This is an on-site pack. It lives in your
+knowledge base, and it's never published.
+
+00:01:36.707 --> 00:01:41.587
+Open the pack file. No kinds yet,
+and no states. That's our job.
+
+00:01:42.467 --> 00:01:46.227
+First, the kind. A kind is a sort of page.
+
+00:01:46.627 --> 00:01:48.147
+Mine is called project.
+
+00:01:48.467 --> 00:01:52.707
+It's any page in a projects folder,
+with a P and a number in its name.
+
+00:01:53.087 --> 00:01:56.147
+And once a number is used,
+it's never given out again.
+
+00:01:57.107 --> 00:02:02.147
+Second, the states. Planned.
+Active. Done. Archived.
+
+00:02:02.527 --> 00:02:04.707
+The Cube calls that a lifecycle:
+
+00:02:04.747 --> 00:02:07.907
+the states a page moves through,
+and the moves between them.
+
+00:02:08.687 --> 00:02:10.607
+Third... the rule.
+
+00:02:11.077 --> 00:02:14.927
+To go from planned to active,
+the deadline has to be filled in.
+
+00:02:15.167 --> 00:02:18.207
+That's the sentence from the
+method. It's one line now.
+
+00:02:19.007 --> 00:02:23.327
+Last, a form, so that a new project
+starts with the right blanks.
+
+00:02:23.557 --> 00:02:27.007
+A title. An outcome.
+And an empty deadline.
+
+00:02:27.297 --> 00:02:30.287
+I also renamed the example
+skill, and filled it in.
+
+00:02:30.607 --> 00:02:32.287
+We'll open that one in part two.
+
+00:02:32.687 --> 00:02:34.127
+And that's the whole pack.
+
+00:02:35.013 --> 00:02:36.893
+Add the pack, from its folder.
+
+00:02:37.573 --> 00:02:42.653
+The Cube lists what it installed.
+And then it says: commit these yourself.
+
+00:02:43.413 --> 00:02:48.943
+That's on purpose. A pack brings rules,
+and changing the rules is a person's move.
+
+00:02:49.523 --> 00:02:51.093
+So read what changed.
+
+00:02:51.173 --> 00:02:55.053
+There's the new pack, and one line
+in your rule book that names it.
+
+00:02:55.813 --> 00:03:00.403
+Then commit it. The commit carries a
+note that this one was yours to make.
+
+00:03:01.333 --> 00:03:02.373
+Commit allowed!
+
+00:03:03.933 --> 00:03:06.893
+Now use it. I ask for a new project.
+
+00:03:07.373 --> 00:03:12.093
+The form is there, and it has the next
+free number. This is project one.
+
+00:03:12.973 --> 00:03:15.613
+I fill in the title: Learn Spanish.
+
+00:03:15.933 --> 00:03:19.373
+And the outcome: order a
+whole meal in Spanish.
+
+00:03:19.853 --> 00:03:21.853
+The deadline... I leave empty.
+
+00:03:22.493 --> 00:03:24.733
+Now I move it to active.
+
+00:03:26.593 --> 00:03:27.733
+And there it is.
+
+00:03:29.073 --> 00:03:33.633
+Read it slowly. It names the move,
+from planned to active.
+
+00:03:34.033 --> 00:03:36.433
+It names what's missing: the deadline.
+
+00:03:36.833 --> 00:03:39.953
+It names the page.
+And nothing was written.
+
+00:03:40.273 --> 00:03:42.833
+That's your rule, in The Cube's words.
+
+00:03:43.653 --> 00:03:46.453
+So I give it a date. The end of March.
+
+00:03:46.693 --> 00:03:51.413
+I commit that first, because the move
+only counts what's been committed.
+
+00:03:51.493 --> 00:03:52.723
+And I move it again.
+
+00:03:53.953 --> 00:03:57.593
+Active! Now "Learn Spanish" is a project.
+
+00:03:59.153 --> 00:04:03.473
+One honest limit. This small
+pack looks only at the move.
+
+00:04:03.553 --> 00:04:06.673
+Take the deadline out next week,
+and it says nothing.
+
+00:04:06.753 --> 00:04:09.953
+For that, a pack can bring
+a check script of its own.
+
+00:04:10.907 --> 00:04:13.327
+The pack we wrote for ourselves has one.
+
+00:04:13.567 --> 00:04:16.927
+It has three kinds of page,
+and thirteen rules.
+
+00:04:17.437 --> 00:04:22.807
+And we wrote a second pack, for another
+method. Zettelkasten, the slip box.
+
+00:04:23.167 --> 00:04:26.087
+Five kinds of note. Seventeen rules.
+
+00:04:26.797 --> 00:04:31.107
+Here's one of them. A link
+between two notes has to say why.
+
+00:04:31.467 --> 00:04:34.027
+This note has a link, and no reason.
+
+00:04:35.147 --> 00:04:39.207
+So the check asks for a sentence:
+why do these two connect?
+
+00:04:40.617 --> 00:04:44.727
+And in that pack, filing a note
+as permanent is a person's move.
+
+00:04:45.207 --> 00:04:48.807
+Tried here under an agent's
+name, the answer is clear:
+
+00:04:48.847 --> 00:04:51.687
+an agent drafts, and a person moves it on.
+
+00:04:52.727 --> 00:04:54.567
+You decide what you believe.
+
+00:04:55.527 --> 00:04:59.107
+Those two packs are ours.
+They don't come with The Cube today.
+
+00:04:59.507 --> 00:05:01.667
+But now you know how to write one.
+
+00:05:02.937 --> 00:05:04.987
+Part two. The skill.
+
+00:05:05.377 --> 00:05:10.707
+A skill is a page of guidance that your
+agent reads. And this one has two parts.
+
+00:05:11.367 --> 00:05:16.087
+Researched. That's what the source says,
+with a link, and the day it was read.
+
+00:05:16.407 --> 00:05:19.647
+And team rules. That's
+what your team decided.
+
+00:05:19.927 --> 00:05:25.967
+Ours says: at most five active projects at
+a time. You won't find that in any book.
+
+00:05:26.777 --> 00:05:29.727
+If you write software,
+do the same with your tools.
+
+00:05:29.927 --> 00:05:32.607
+One skill for each technology you use.
+
+00:05:32.887 --> 00:05:37.927
+What its documentation says goes on top.
+What you agreed goes underneath.
+
+00:05:38.813 --> 00:05:40.993
+Now, what you read gets old.
+
+00:05:41.693 --> 00:05:44.653
+So each skill keeps the
+day it was last checked.
+
+00:05:44.733 --> 00:05:47.053
+After ninety days, the check tells you.
+
+00:05:47.723 --> 00:05:50.323
+I put an old date in this one,
+so you can see it.
+
+00:05:51.693 --> 00:05:54.563
+Ninety-nine days. Read its sources again.
+
+00:05:56.133 --> 00:05:58.693
+So you do, or your agent does.
+
+00:05:58.733 --> 00:06:02.053
+The new line goes under researched,
+and the date moves up.
+
+00:06:03.283 --> 00:06:08.043
+The refresh is a commit of its own, with
+its own name. And the warning is gone.
+
+00:06:09.873 --> 00:06:12.723
+But what if a refresh goes too far?
+
+00:06:13.613 --> 00:06:18.003
+This one changes your team's rule.
+Five projects becomes ten.
+
+00:06:19.613 --> 00:06:20.493
+Refused!
+
+00:06:21.553 --> 00:06:23.663
+It names the section, and the line.
+
+00:06:24.833 --> 00:06:29.513
+The skeleton came with that protection.
+Two lines, near the end of the pack file.
+
+00:06:30.063 --> 00:06:34.023
+The first one says: a refresh
+may not touch the team rules.
+
+00:06:34.513 --> 00:06:37.673
+The second one says:
+only a person changes them.
+
+00:06:38.843 --> 00:06:43.273
+So here is the same change again, in an
+ordinary commit, under an agent's name.
+
+00:06:45.053 --> 00:06:46.183
+Refused again.
+
+00:06:47.613 --> 00:06:49.723
+And then I make the change myself.
+
+00:06:51.493 --> 00:06:55.053
+Allowed. With a note that
+this is a person's act.
+
+00:06:56.153 --> 00:07:00.733
+So your team's rules can change.
+But it's a person who changes them.
+
+00:07:01.133 --> 00:07:01.773
+One limit.
+
+00:07:02.173 --> 00:07:05.853
+An agent that hides its name
+isn't caught by that second line,
+
+00:07:06.053 --> 00:07:08.173
+unless you turn on signed acts.
+
+00:07:09.160 --> 00:07:12.240
+Part three. A pack from someone else.
+
+00:07:12.920 --> 00:07:14.800
+A pack can bring scripts.
+
+00:07:15.000 --> 00:07:18.610
+And those scripts run at every
+commit, with your rights.
+
+00:07:19.720 --> 00:07:21.720
+There is no sandbox.
+
+00:07:23.100 --> 00:07:27.150
+So before it adds a stranger's pack,
+The Cube shows you what's in it.
+
+00:07:27.760 --> 00:07:30.430
+Where it came from,
+and whose key signed it.
+
+00:07:30.960 --> 00:07:33.040
+And every file in it that can run.
+
+00:07:33.680 --> 00:07:34.900
+Then it asks you.
+
+00:07:35.560 --> 00:07:39.160
+The answer is a y, that you
+type at your own terminal.
+
+00:07:39.970 --> 00:07:45.120
+That's a guardrail, not a wall. It stops
+an agent from saying yes by accident.
+
+00:07:45.600 --> 00:07:48.080
+It won't stop one that is
+set on getting around it.
+
+00:07:49.040 --> 00:07:53.150
+So ask yourself one thing:
+do I trust the person who wrote this?
+
+00:07:54.600 --> 00:07:56.280
+Three things to take with you.
+
+00:07:56.890 --> 00:08:01.430
+A pack names a kind of page,
+its states, and what each move needs.
+
+00:08:01.930 --> 00:08:05.590
+A skill keeps what you read apart
+from what your team decided.
+
+00:08:06.120 --> 00:08:10.310
+And you say yes to a stranger's pack
+yourself, once you know who wrote it.
+
+00:08:11.440 --> 00:08:14.040
+So pick one rule from a method you like.
+
+00:08:14.160 --> 00:08:16.870
+Just one. And write it
+down where it gets read.
+
+00:08:17.940 --> 00:08:18.610
+The Cube.
+
+00:08:19.340 --> 00:08:21.300
+Your method, with a memory.

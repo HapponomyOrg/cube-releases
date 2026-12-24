@@ -1,0 +1,230 @@
+WEBVTT
+
+00:00:01.580 --> 00:00:07.940
+The plan says: you add an item.
+The code says: an item, and a quantity.
+
+00:00:08.300 --> 00:00:09.980
+So which one is right?
+
+00:00:10.220 --> 00:00:11.690
+And who gets to say?
+
+00:00:12.640 --> 00:00:16.040
+Plans and code drift apart. It's normal.
+
+00:00:16.490 --> 00:00:19.400
+What hurts is when it happens quietly.
+
+00:00:19.720 --> 00:00:23.320
+The next person, or the
+next agent, reads the plan.
+
+00:00:23.720 --> 00:00:26.070
+And builds on something that isn't there.
+
+00:00:27.047 --> 00:00:28.447
+Here's how it happened.
+
+00:00:28.727 --> 00:00:33.647
+While the list was being built,
+the plan was approved, with one more wish.
+
+00:00:34.307 --> 00:00:37.427
+Let people say how many
+of each item they need.
+
+00:00:38.677 --> 00:00:44.787
+And the agent built it. Sensible! It even
+said so itself: this is not in the spec.
+
+00:00:46.827 --> 00:00:50.507
+Here it is in the app.
+A name. And: how many.
+
+00:00:52.807 --> 00:00:56.427
+The app knows. The plan doesn't. Not yet.
+
+00:00:58.358 --> 00:01:02.678
+In Pantry, sign-in is shipped.
+Now the list is being built.
+
+00:01:03.218 --> 00:01:09.278
+And its plan is locked. We saw that
+in video fifty-one: no quiet edits.
+
+00:01:10.638 --> 00:01:14.398
+So The Cube gives the difference
+a place to live. A note.
+
+00:01:15.678 --> 00:01:20.238
+Ask for one! The Cube looks at what
+changed in the code, and drafts a note.
+
+00:01:21.008 --> 00:01:23.858
+It's pending. And it has
+not touched the plan.
+
+00:01:27.538 --> 00:01:32.848
+The note asks three things. What was
+planned. What was built. And why.
+
+00:01:33.418 --> 00:01:38.178
+Try to accept it with those
+still empty? Refused.
+
+00:01:38.258 --> 00:01:41.058
+So we answer them. Planned: a name.
+
+00:01:41.458 --> 00:01:46.498
+Built: a name and a quantity.
+Why: people asked how many.
+
+00:01:47.498 --> 00:01:50.538
+And under that, we write the
+new sentence for the plan.
+
+00:01:54.827 --> 00:01:59.547
+Now, the part that matters.
+This note changes what the app does.
+
+00:02:00.267 --> 00:02:07.197
+So we mark it as a change of intent. And a
+change of intent is a person's decision.
+
+00:02:07.267 --> 00:02:11.587
+Watch an agent try to accept it.
+Refused. Ask a person.
+
+00:02:13.207 --> 00:02:15.737
+Can it reject it, then? Refused again.
+
+00:02:17.627 --> 00:02:20.307
+So it's yours. You have two answers.
+
+00:02:20.987 --> 00:02:23.547
+You can say no: the plan stands.
+
+00:02:23.787 --> 00:02:30.507
+But a no has to point somewhere.
+To the work that answers it.
+
+00:02:30.547 --> 00:02:35.107
+And it shows up on your
+list, waiting for you.
+
+00:02:35.187 --> 00:02:38.727
+Or you say yes: the code was right.
+
+00:02:38.797 --> 00:02:42.527
+And the plan is updated in that
+same step. With your name on it.
+
+00:02:44.007 --> 00:02:47.287
+Look: the locked plan now
+says, with a quantity!
+
+00:02:49.807 --> 00:02:51.567
+One reminder comes with it.
+
+00:02:51.607 --> 00:02:53.807
+The overview page is now behind.
+
+00:02:53.927 --> 00:02:59.847
+So we bring it up to date.
+
+00:02:59.977 --> 00:03:02.727
+What if the one who notices
+doesn't write code?
+
+00:03:02.780 --> 00:03:08.647
+A tester, say. They can file a report.
+
+00:03:08.727 --> 00:03:11.607
+It lands in the same place:
+waiting for you.
+
+00:03:14.213 --> 00:03:17.693
+Two smaller changes.
+A rename, and a delete.
+
+00:03:18.773 --> 00:03:24.933
+We've added two ideas: history,
+and buy again. Buy again needs history.
+
+00:03:26.273 --> 00:03:30.233
+Now we rename history,
+to past trips. One command.
+
+00:03:30.753 --> 00:03:32.923
+And everything that pointed at it follows!
+
+00:03:36.713 --> 00:03:38.233
+It works on an idea.
+
+00:03:38.473 --> 00:03:42.633
+On a locked spec, it's refused:
+its name is part of the plan.
+
+00:03:42.953 --> 00:03:44.433
+So rename early.
+
+00:03:45.593 --> 00:03:48.513
+Now delete past trips. Refused.
+
+00:03:48.843 --> 00:03:54.193
+The Cube shows you what still rests on it.
+Buy again. And there's no way to force it.
+
+00:03:55.413 --> 00:03:59.423
+Delete the one that nothing rests on,
+and it goes. With your name.
+
+00:04:03.760 --> 00:04:07.000
+Step back, and look at the
+knowledge base as a whole.
+
+00:04:07.760 --> 00:04:10.360
+Every spec, and what it rests on.
+
+00:04:11.130 --> 00:04:16.300
+Pick the list, and you
+see what it's tied to.
+
+00:04:16.440 --> 00:04:18.860
+And the plan and the app agree again.
+
+00:04:21.792 --> 00:04:25.632
+Two things to know.
+The Cube reads what changed.
+
+00:04:25.672 --> 00:04:30.772
+It doesn't judge who's right,
+the plan or the code. That's your call.
+
+00:04:30.842 --> 00:04:35.772
+And a yes changes the plan, right there.
+So read the note before you answer.
+
+00:04:37.142 --> 00:04:40.312
+So, three things.
+A difference becomes a note.
+
+00:04:40.702 --> 00:04:43.352
+A change of intent is decided by a person.
+
+00:04:43.672 --> 00:04:45.992
+And a rename takes its pointers along,
+
+00:04:46.072 --> 00:04:49.272
+while a delete is refused if
+something still rests on it.
+
+00:04:50.552 --> 00:04:53.302
+Next: shared words, and decisions.
+
+00:04:53.822 --> 00:04:54.472
+The Cube.
+
+00:04:54.992 --> 00:04:56.392
+Write it down once.

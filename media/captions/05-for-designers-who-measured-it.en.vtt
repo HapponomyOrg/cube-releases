@@ -1,0 +1,39 @@
+WEBVTT
+
+00:00:01.580 --> 00:00:05.780
+Your token file says this grey
+has a contrast of four point six.
+
+00:00:06.510 --> 00:00:07.340
+Who measured it?
+
+00:00:08.060 --> 00:00:10.540
+Nobody. Someone typed it.
+
+00:00:10.620 --> 00:00:13.210
+The design pack measures it,
+from the two colours.
+
+00:00:13.740 --> 00:00:14.900
+Three point six!
+
+00:00:15.020 --> 00:00:18.140
+Below the minimum. The commit is refused.
+
+00:00:18.220 --> 00:00:20.890
+Fix the colour and the
+number, and it passes.
+
+00:00:21.420 --> 00:00:24.700
+It reads your design files,
+not the finished product.
+
+00:00:24.780 --> 00:00:27.450
+But those files are where
+your agent gets its colours.
+
+00:00:27.980 --> 00:00:28.700
+The Cube.
+
+00:00:29.200 --> 00:00:31.420
+Numbers that somebody measured.
