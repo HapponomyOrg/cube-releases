@@ -39,8 +39,9 @@
 # binaries of a 0.1.0 install (in the install folder itself) become the
 # folder of their version.
 #
-# A release may have no build for your system (Linux first: a macOS build
-# that failed is left out). The installer then installs nothing, exits 1,
+# A release before 0.7.7 may have no build for your system (Linux first: a
+# macOS build that failed was left out; from 0.7.7 every release has a build
+# for Linux, macOS and Windows). The installer then installs nothing, exits 1,
 # and prints the command that installs the newest earlier release with a
 # build for it, when the manifest names one ("last_builds"), with what that
 # release lacks. It installs that release only when you run that command.
@@ -383,11 +384,11 @@ earlier_note() {
     [ -z "$found" ] || printf ', and cube %s as the newest earlier build for %s' "$found" "$TARGET"
 }
 
-# The release has no build for $TARGET (Linux first: its build or tests
-# failed): the error, then, when the manifest names the newest earlier
-# release with a build for it, the command that installs that release and
-# what it lacks; exit 1, nothing written (owner, 2026-11-20: refuse, but name
-# the older version; never a silent fallback).
+# The release has no build for $TARGET (a release before 0.7.7, Linux
+# first: its build or tests failed): the error, then, when the manifest
+# names the newest earlier release with a build for it, the command that
+# installs that release and what it lacks; exit 1, nothing written (owner,
+# 2026-11-20: refuse, but name the older version; never a silent fallback).
 no_build() {
     system=$(system_name)
     printf 'install.sh: error: %s\n' "cube $VERSION has no build for $system ($TARGET): the release left $system out, as its build or its tests failed; nothing was installed, and a cube installed before keeps working (release notes: https://github.com/$CUBE_RELEASES_REPO/releases/tag/$TAG)" >&2

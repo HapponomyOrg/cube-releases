@@ -37,8 +37,9 @@
 # binaries of a 0.1.0 install (in the install folder itself) become the
 # folder of their version.
 #
-# A release may have no build for Windows (Linux first: a Windows build that
-# failed is left out). The installer then installs nothing, stops with an
+# A release before 0.7.7 may have no build for Windows (Linux first: a
+# Windows build that failed was left out; from 0.7.7 every release has a
+# Windows build). The installer then installs nothing, stops with an
 # error, and prints the command that installs the newest earlier release
 # with a Windows build, when the manifest names one ("last_builds"), with
 # what that release lacks. It installs that release only when you run that

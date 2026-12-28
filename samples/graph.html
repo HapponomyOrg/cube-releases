@@ -238,6 +238,10 @@ const VIEWS = {
 const FOCUS_TYPES = ALL_TYPES.filter((t) => t !== 'field');
 const DONE = new Set(['SHIPPED', 'SUPERSEDED', 'DEPRECATED', 'ARCHIVED']);
 
+const NOTHING_MATCHES = 'Nothing matches these filters. Turn on more node types or relations.';
+// The Sub-specs view hides unlinked sub-specs, so with no link at all it is empty: say why.
+const SUB_SPEC_LINKS = DATA.edges.some((e) => e.rel === 'DEPENDS_ON_SUB_SPEC');
+const NO_SUB_SPEC_LINKS = 'No sub-spec links yet: no sub-spec names another in identity.depends_on_subspecs. Choose Everything to see every sub-spec.';
 const NODES = new Map(DATA.nodes.map((n) => [n.id, n]));
 const LINKS = new Map(DATA.nodes.map((n) => [n.id, []]));
 for (const e of DATA.edges) {
@@ -421,6 +425,7 @@ function render() {
   });
 
   $('empty').hidden = hop.size > 0;
+  $('empty').textContent = !state.focus && state.view === 'subspecs' && !SUB_SPEC_LINKS ? NO_SUB_SPEC_LINKS : NOTHING_MATCHES;
   const realEdges = edges.filter((e) => e.rel !== COMBINED).length;
   const combined = edges.length - realEdges;
   const summary = [

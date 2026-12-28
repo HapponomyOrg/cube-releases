@@ -1,25 +1,25 @@
 {
   "schema": 1,
   "channel": "alpha",
-  "version": "0.7.6",
-  "tag": "cube-v0.7.6",
-  "serial": 12,
-  "issued": "2026-12-17T21:19:38Z",
-  "expires": "2027-03-17T21:19:38Z",
+  "version": "0.7.7",
+  "tag": "cube-v0.7.7",
+  "serial": 13,
+  "issued": "2026-12-28T15:24:20Z",
+  "expires": "2027-03-28T15:24:20Z",
   "targets": {
-    "x86_64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.6/cube-x86_64-unknown-linux-musl.tar.gz", "sha256": "1a3b6f42aaab40da6f96e6ab6e410b85c993b0c386b1d525f063ed8c6d597fe4", "size": 30417426},
-    "aarch64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.6/cube-aarch64-unknown-linux-musl.tar.gz", "sha256": "30d10a4a68f31b861d69fceb1027cbfd10a98619673fb0c44cf08b228e3ce76e", "size": 28149527},
-    "x86_64-apple-darwin": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.6/cube-x86_64-apple-darwin.tar.gz", "sha256": "7f9643ba4c7818b2399fdf78313a8fb7628abadc80114c3d4ee37b3cc9ba701c", "size": 28615686},
-    "aarch64-apple-darwin": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.6/cube-aarch64-apple-darwin.tar.gz", "sha256": "f711a66e3b5ab96a9ff47a3d68ccc76475c7836b73897bad8932aade75629aba", "size": 27552955},
-    "x86_64-pc-windows-msvc": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.6/cube-x86_64-pc-windows-msvc.zip", "sha256": "718f0ab8e89e7a43cd78830e53a9415a526ee5b72e21c9bbf9b64ab9e60fbb11", "size": 28945506}
+    "x86_64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-x86_64-unknown-linux-musl.tar.gz", "sha256": "79f1830ec49707709b3dd959d85ba9a3b6376c71afe1b30d2a61852fd1330437", "size": 32389687},
+    "aarch64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-aarch64-unknown-linux-musl.tar.gz", "sha256": "762104ba7d86db9a86da5d2da149d19a4d1a6d1526c6ff8162de51a599029350", "size": 29970842},
+    "x86_64-apple-darwin": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-x86_64-apple-darwin.tar.gz", "sha256": "d1bd91d5011f3739a881ed56a6f6846812c1209100617102ba7188537757d95f", "size": 29602197},
+    "aarch64-apple-darwin": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-aarch64-apple-darwin.tar.gz", "sha256": "b256ccca85a8e950cf46582b34a0b449a028b5769e01d8d8fd8558f0847752e1", "size": 28489609},
+    "x86_64-pc-windows-msvc": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-x86_64-pc-windows-msvc.zip", "sha256": "6bd36ca0d3e17ac9bc31bdf750a737a4f0319d31b4fd1b11361ff9d2510d8599", "size": 30938444}
   },
   "kits": {
-    "core": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.6/kit-core-0.7.5.tar.gz", "sha256": "6308552b6fb5644d1731b4d589e588a164371cfe83855c3d2b6008897b31ff92", "size": 1102439, "version": "0.7.5"},
-    "architecture": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.4/pack-architecture-0.3.0.tar.gz", "sha256": "151b927ccb0832154188e77ab0d2290b632dfee6de0bee7ca95e5938e326d322", "size": 281643, "version": "0.3.0"},
+    "core": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/kit-core-0.7.7.tar.gz", "sha256": "425f17777ac724a4937bd24e055fc263703ea06a950527341b595a39f7921e84", "size": 1130604, "version": "0.7.7"},
+    "architecture": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/pack-architecture-0.3.1.tar.gz", "sha256": "3dcab27d94de3291781397b856617bfb11366c962162a3a963580f0e54626cce", "size": 281643, "version": "0.3.1"},
     "business": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.4/pack-business-0.2.0.tar.gz", "sha256": "fc2c6aa52b0122d8aae5e122a021ca9e7e887c186b022a49b0022cb3b9e949bb", "size": 64535, "version": "0.2.0"},
-    "design": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.4/pack-design-0.2.0.tar.gz", "sha256": "21c4a8b47fade8eb43d3acb6fa42fde4086b789bd0bbe7b719973706ce65d51c", "size": 694857, "version": "0.2.0"},
-    "engineering": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.4/pack-engineering-0.1.2.tar.gz", "sha256": "1f2687e182d6664610965f140162608bd33e2918fb9cbc87fbc1ddfec9f37283", "size": 306219, "version": "0.1.2"},
+    "design": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/pack-design-0.2.1.tar.gz", "sha256": "5ad826c654c34f8eb1a2dbc3171e3b1c6b667f82e4b84f59f4c29f11450e15e4", "size": 695881, "version": "0.2.1"},
+    "engineering": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/pack-engineering-0.1.3.tar.gz", "sha256": "eb077a30b035e3af004244541277a626c0082787c33112f10a0bf7a5b9b7941c", "size": 308267, "version": "0.1.3"},
     "s3": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.4/pack-s3-0.1.0.tar.gz", "sha256": "eec1bd0d24029e4cb6b441cc018e24853c8f7c064db48d489ab338a5c82765e2", "size": 57879, "version": "0.1.0"},
-    "saas": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.4/pack-saas-0.2.0.tar.gz", "sha256": "aa42788f38e8c403bcd7f1bd6e7f752fc84f920f81c72df6e31f8d704a12709f", "size": 862808, "version": "0.2.0"}
+    "saas": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/pack-saas-0.3.0.tar.gz", "sha256": "b36af5d27c6fb7a50ad0fb38570afcb7525dcb07aabf28ead0b033cfdab37dfb", "size": 869464, "version": "0.3.0"}
   }
 }
