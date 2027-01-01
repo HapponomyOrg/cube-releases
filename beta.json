@@ -3,9 +3,9 @@
   "channel": "beta",
   "version": "0.7.7",
   "tag": "cube-v0.7.7",
-  "serial": 4,
-  "issued": "2026-12-28T15:56:09Z",
-  "expires": "2027-03-28T15:56:09Z",
+  "serial": 5,
+  "issued": "2027-01-01T14:34:55Z",
+  "expires": "2027-04-01T14:34:55Z",
   "targets": {
     "x86_64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-x86_64-unknown-linux-musl.tar.gz", "sha256": "79f1830ec49707709b3dd959d85ba9a3b6376c71afe1b30d2a61852fd1330437", "size": 32389687},
     "aarch64-unknown-linux-musl": {"url": "https://github.com/HapponomyOrg/cube-releases/releases/download/cube-v0.7.7/cube-aarch64-unknown-linux-musl.tar.gz", "sha256": "762104ba7d86db9a86da5d2da149d19a4d1a6d1526c6ff8162de51a599029350", "size": 29970842},
